@@ -1,3 +1,4 @@
+# The three commands of Git are
 - `git add.`
-- `git comit -m "anything"`
+- `git commit -m "anything"`
 - `git push`
